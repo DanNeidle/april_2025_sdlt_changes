@@ -11,6 +11,8 @@ public website. Just click the download button on those charts.
 The data files aren't in GitHub for size and copyright reasons.
 To reproduce the analysis, first recreate `code/data/` using the file list below.
 
+Unfortunately, we can't provide any support or guidance with using these materials.
+
 ## Folder Structure
 
 - `data/`: active source data needed to reproduce the calculations. See `data/README.md`.
