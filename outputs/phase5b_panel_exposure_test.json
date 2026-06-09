@@ -1,0 +1,131 @@
+{
+  "coverage": {
+    "months": [
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "districts": 294,
+    "observations": 7056,
+    "exposure_definition": "pre-change Jan 2024-Mar 2025 share of Price Paid transactions above GBP300k"
+  },
+  "exposure_summary": {
+    "district_count": 294,
+    "share_over_300k_quantiles": {
+      "0": 0.03587270973963356,
+      "0.3333333333333333": 0.32039930917934895,
+      "0.5": 0.49227332612783176,
+      "0.6666666666666666": 0.6526276022785669,
+      "1": 0.9599056603773585
+    }
+  },
+  "aggregate_rows": [
+    {
+      "group": "High exposure LADs, top third by pre-change share over GBP300k",
+      "comparison": "Q1 2025 vs Q1 2024",
+      "earlier_period": "Q1 2024",
+      "earlier_transactions": 50538.0,
+      "later_period": "Q1 2025 forestalling period",
+      "later_transactions": 83274.0,
+      "change": 32736.0,
+      "pct_change": 64.77502077644544
+    },
+    {
+      "group": "High exposure LADs, top third by pre-change share over GBP300k",
+      "comparison": "Apr-Dec 2025 vs Apr-Dec 2024",
+      "earlier_period": "Apr-Dec 2024",
+      "earlier_transactions": 194821.0,
+      "later_period": "Apr-Dec 2025 post-change",
+      "later_transactions": 140842.0,
+      "change": -53979.0,
+      "pct_change": -27.70697204100174
+    },
+    {
+      "group": "Middle exposure LADs",
+      "comparison": "Q1 2025 vs Q1 2024",
+      "earlier_period": "Q1 2024",
+      "earlier_transactions": 62289.0,
+      "later_period": "Q1 2025 forestalling period",
+      "later_transactions": 95144.0,
+      "change": 32855.0,
+      "pct_change": 52.74607073480069
+    },
+    {
+      "group": "Middle exposure LADs",
+      "comparison": "Apr-Dec 2025 vs Apr-Dec 2024",
+      "earlier_period": "Apr-Dec 2024",
+      "earlier_transactions": 240633.0,
+      "later_period": "Apr-Dec 2025 post-change",
+      "later_transactions": 183589.0,
+      "change": -57044.0,
+      "pct_change": -23.705809261406372
+    },
+    {
+      "group": "Low exposure LADs, bottom third by pre-change share over GBP300k",
+      "comparison": "Q1 2025 vs Q1 2024",
+      "earlier_period": "Q1 2024",
+      "earlier_transactions": 68673.0,
+      "later_period": "Q1 2025 forestalling period",
+      "later_transactions": 97273.0,
+      "change": 28600.0,
+      "pct_change": 41.64664424155053
+    },
+    {
+      "group": "Low exposure LADs, bottom third by pre-change share over GBP300k",
+      "comparison": "Apr-Dec 2025 vs Apr-Dec 2024",
+      "earlier_period": "Apr-Dec 2024",
+      "earlier_transactions": 259297.0,
+      "later_period": "Apr-Dec 2025 post-change",
+      "later_transactions": 203651.0,
+      "change": -55646.0,
+      "pct_change": -21.46033313150557
+    }
+  ],
+  "models": {
+    "high_exposure_indicator": {
+      "post_term": "post_change:high_exposure",
+      "post_coef": -0.07335920147048153,
+      "post_pct_effect": -7.073302399529613,
+      "post_pvalue": 2.319829670495189e-11,
+      "forestalling_term": "forestalling:high_exposure",
+      "forestalling_coef": 0.0772892033085135,
+      "forestalling_pct_effect": 8.035447330535984,
+      "forestalling_pvalue": 3.3656571028071995e-16,
+      "nobs": 7056,
+      "r2": 0.9432446783185461
+    },
+    "continuous_share_over_300k": {
+      "post_term": "post_change:share_over_300k",
+      "post_coef": -0.16704712080512055,
+      "post_pct_effect": -15.38402613303671,
+      "post_pvalue": 1.801379417324513e-18,
+      "forestalling_term": "forestalling:share_over_300k",
+      "forestalling_coef": 0.15506019679832161,
+      "forestalling_pct_effect": 16.77282524915553,
+      "forestalling_pvalue": 3.774240357633453e-18,
+      "nobs": 7056,
+      "r2": 0.9439625161500674
+    }
+  }
+}

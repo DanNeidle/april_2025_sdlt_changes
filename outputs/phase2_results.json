@@ -1,0 +1,88 @@
+{
+  "march_rows": [
+    {
+      "metric": "HMRC SDLT receipts, GBPm",
+      "mar_2024": "864",
+      "mar_2025": "1,408",
+      "mar_2026": "1,157",
+      "mar_2025_vs_2024": "63.0%",
+      "mar_2026_vs_2025": "-17.8%"
+    },
+    {
+      "metric": "ONS MM9F land/property stamp duty, GBPm",
+      "mar_2024": "956",
+      "mar_2025": "1,498",
+      "mar_2026": "1,264",
+      "mar_2025_vs_2024": "56.7%",
+      "mar_2026_vs_2025": "-15.6%"
+    },
+    {
+      "metric": "HMRC UK residential transactions",
+      "mar_2024": "87,170",
+      "mar_2025": "165,690",
+      "mar_2026": "101,070",
+      "mar_2025_vs_2024": "90.1%",
+      "mar_2026_vs_2025": "-39.0%"
+    },
+    {
+      "metric": "HMRC UK residential transactions, SA",
+      "mar_2024": "86,100",
+      "mar_2025": "176,190",
+      "mar_2026": "104,070",
+      "mar_2025_vs_2024": "104.6%",
+      "mar_2026_vs_2025": "-40.9%"
+    }
+  ],
+  "april_rows": [
+    {
+      "metric": "HMRC SDLT receipts, GBPm",
+      "apr_2024": "957",
+      "apr_2025": "1,306",
+      "apr_2026": "1,287",
+      "apr_2025_vs_2024": "36.5%",
+      "apr_2026_vs_2025": "-1.5%"
+    },
+    {
+      "metric": "ONS MM9F land/property stamp duty, GBPm",
+      "apr_2024": "1,136",
+      "apr_2025": "1,495",
+      "apr_2026": "1,483",
+      "apr_2025_vs_2024": "31.6%",
+      "apr_2026_vs_2025": "-0.8%"
+    }
+  ],
+  "period_rows": [
+    {
+      "metric": "HMRC SDLT receipts Jan-Apr, GBPm",
+      "v2024": "3,410",
+      "v2025": "4,613",
+      "v2026": "4,338",
+      "pct_2026_vs_2024": "27.2%",
+      "pct_2026_vs_2025": "-6.0%"
+    },
+    {
+      "metric": "ONS MM9F receipts Jan-Apr, GBPm",
+      "v2024": "3,814",
+      "v2025": "5,066",
+      "v2026": "4,843",
+      "pct_2026_vs_2024": "27.0%",
+      "pct_2026_vs_2025": "-4.4%"
+    },
+    {
+      "metric": "HMRC UK residential transactions Q1",
+      "v2024": "227,400",
+      "v2025": "339,620",
+      "v2026": "269,120",
+      "pct_2026_vs_2024": "18.3%",
+      "pct_2026_vs_2025": "-20.8%"
+    },
+    {
+      "metric": "HMRC UK residential transactions Q1, SA",
+      "v2024": "252,570",
+      "v2025": "380,560",
+      "v2026": "304,130",
+      "pct_2026_vs_2024": "20.4%",
+      "pct_2026_vs_2025": "-20.1%"
+    }
+  ]
+}

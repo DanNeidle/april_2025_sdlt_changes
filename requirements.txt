@@ -1,0 +1,7 @@
+odfpy
+openpyxl
+pandas
+matplotlib
+statsmodels
+numpy
+scipy

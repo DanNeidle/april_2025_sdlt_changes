@@ -1,0 +1,155 @@
+{
+  "metrics": [
+    {
+      "metric": "BoE mortgage approvals for house purchase, seasonally adjusted",
+      "q1_2024": 177684.0,
+      "q1_2025": 195507.0,
+      "q1_2026": 186593.0,
+      "unit": "count",
+      "method": "Q1 monthly total",
+      "change_2026_vs_2025": -8914.0,
+      "change_2026_vs_2024": 8909.0
+    },
+    {
+      "metric": "BoE official Bank Rate",
+      "q1_2024": 5.25,
+      "q1_2025": 4.599206349206349,
+      "q1_2026": 3.75,
+      "unit": "pct",
+      "method": "Q1 daily average",
+      "change_2026_vs_2025": -0.8492063492063489,
+      "change_2026_vs_2024": -1.5
+    },
+    {
+      "metric": "BoE quoted rate: 2-year fixed mortgage, 75% LTV",
+      "q1_2024": 4.670000000000001,
+      "q1_2025": 4.456666666666667,
+      "q1_2026": 4.083333333333333,
+      "unit": "pct",
+      "method": "Q1 monthly average",
+      "change_2026_vs_2025": -0.37333333333333396,
+      "change_2026_vs_2024": -0.5866666666666678
+    },
+    {
+      "metric": "ONS unemployment rate, 16+, seasonally adjusted",
+      "q1_2024": 4.3,
+      "q1_2025": 4.5,
+      "q1_2026": 4.95,
+      "unit": "pct",
+      "method": "Q1 monthly average; 2026 uses Jan-Feb because March is not yet in the file",
+      "change_2026_vs_2025": 0.4500000000000002,
+      "change_2026_vs_2024": 0.6500000000000004
+    },
+    {
+      "metric": "ONS real regular pay growth, whole economy, three-month YoY",
+      "q1_2024": 1.8333333333333333,
+      "q1_2025": 1.9666666666666666,
+      "q1_2026": 0.23333333333333336,
+      "unit": "pct",
+      "method": "Q1 monthly average; 2026 uses Jan-Feb because March is not yet in the file",
+      "change_2026_vs_2025": -1.7333333333333332,
+      "change_2026_vs_2024": -1.5999999999999999
+    }
+  ],
+  "quoted_rate_labels": {
+    "IUMBV34": "2-year fixed mortgage, 60% LTV",
+    "IUMBV37": "2-year fixed mortgage, 75% LTV",
+    "IUMBV42": "2-year fixed mortgage, 85% LTV",
+    "IUMB482": "2-year fixed mortgage, 90% LTV",
+    "IUMTLMV": "Standard variable rate mortgage",
+    "IUMZICQ": "3-year fixed mortgage, 75% LTV",
+    "IUMZICR": "5-year fixed mortgage, 75% LTV"
+  },
+  "latest_months": {
+    "mortgage_approvals": [
+      {
+        "date": "2025-12",
+        "value": 61487.0
+      },
+      {
+        "date": "2026-01",
+        "value": 60354.0
+      },
+      {
+        "date": "2026-02",
+        "value": 62708.0
+      },
+      {
+        "date": "2026-03",
+        "value": 63531.0
+      }
+    ],
+    "bank_rate": [
+      {
+        "date": "2026-05",
+        "value": 3.75
+      },
+      {
+        "date": "2026-05",
+        "value": 3.75
+      },
+      {
+        "date": "2026-05",
+        "value": 3.75
+      },
+      {
+        "date": "2026-05",
+        "value": 3.75
+      }
+    ],
+    "quoted_2y_75_ltv": [
+      {
+        "date": "2026-01",
+        "value": 3.94
+      },
+      {
+        "date": "2026-02",
+        "value": 3.94
+      },
+      {
+        "date": "2026-03",
+        "value": 4.37
+      },
+      {
+        "date": "2026-04",
+        "value": 4.97
+      }
+    ],
+    "unemployment": [
+      {
+        "date": "2025-11",
+        "value": 5.2
+      },
+      {
+        "date": "2025-12",
+        "value": 5.2
+      },
+      {
+        "date": "2026-01",
+        "value": 4.9
+      },
+      {
+        "date": "2026-02",
+        "value": 5.0
+      }
+    ],
+    "real_regular_pay_growth": [
+      {
+        "date": "2025-12",
+        "value": 0.5
+      },
+      {
+        "date": "2026-01",
+        "value": 0.4
+      },
+      {
+        "date": "2026-02",
+        "value": 0.2
+      },
+      {
+        "date": "2026-03",
+        "value": 0.1
+      }
+    ]
+  }
+}

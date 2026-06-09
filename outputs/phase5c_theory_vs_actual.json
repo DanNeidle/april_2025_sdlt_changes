@@ -1,0 +1,85 @@
+{
+  "method": "Compare Part 1 elasticity-implied transaction changes from pre-change Price Paid price mix with Part 2 aggregate and panel outcomes.",
+  "theory_rows": [
+    {
+      "group": "England",
+      "scenario": "standard_owner_occupier",
+      "pre_change_transactions": 1151942,
+      "elasticity_predicted_average_transaction_change_pct": -3.155294127813888
+    },
+    {
+      "group": "England",
+      "scenario": "first_time_buyer_if_eligible",
+      "pre_change_transactions": 1151942,
+      "elasticity_predicted_average_transaction_change_pct": -2.2439097179754244
+    },
+    {
+      "group": "High exposure LADs",
+      "scenario": "standard_owner_occupier",
+      "pre_change_transactions": 328633,
+      "elasticity_predicted_average_transaction_change_pct": -2.766409489446027
+    },
+    {
+      "group": "High exposure LADs",
+      "scenario": "first_time_buyer_if_eligible",
+      "pre_change_transactions": 328633,
+      "elasticity_predicted_average_transaction_change_pct": -3.909403157222429
+    },
+    {
+      "group": "Middle exposure LADs",
+      "scenario": "standard_owner_occupier",
+      "pre_change_transactions": 398066,
+      "elasticity_predicted_average_transaction_change_pct": -3.545915244995553
+    },
+    {
+      "group": "Middle exposure LADs",
+      "scenario": "first_time_buyer_if_eligible",
+      "pre_change_transactions": 398066,
+      "elasticity_predicted_average_transaction_change_pct": -2.333139121801291
+    },
+    {
+      "group": "Low exposure LADs",
+      "scenario": "standard_owner_occupier",
+      "pre_change_transactions": 425243,
+      "elasticity_predicted_average_transaction_change_pct": -3.0901721616174034
+    },
+    {
+      "group": "Low exposure LADs",
+      "scenario": "first_time_buyer_if_eligible",
+      "pre_change_transactions": 425243,
+      "elasticity_predicted_average_transaction_change_pct": -0.8732691729613777
+    }
+  ],
+  "actual_rows": [
+    {
+      "group": "England",
+      "apr_dec_2024_transactions": 694751,
+      "apr_dec_2025_transactions": 528082,
+      "actual_change_pct": -23.98974596654053
+    },
+    {
+      "group": "High exposure LADs",
+      "apr_dec_2024_transactions": 194821,
+      "apr_dec_2025_transactions": 140842,
+      "actual_change_pct": -27.70697204100174
+    },
+    {
+      "group": "Middle exposure LADs",
+      "apr_dec_2024_transactions": 240633,
+      "apr_dec_2025_transactions": 183589,
+      "actual_change_pct": -23.705809261406372
+    },
+    {
+      "group": "Low exposure LADs",
+      "apr_dec_2024_transactions": 259297,
+      "apr_dec_2025_transactions": 203651,
+      "actual_change_pct": -21.46033313150557
+    }
+  ],
+  "comparisons": {
+    "actual_high_minus_low_change_pp": -6.24663890949617,
+    "theory_standard_high_minus_low_pp": 0.3237626721713762,
+    "theory_ftb_high_minus_low_pp": -3.0361339842610513,
+    "panel_high_exposure_additional_effect_pct": -7.1
+  }
+}

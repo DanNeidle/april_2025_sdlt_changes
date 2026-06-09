@@ -1,0 +1,159 @@
+{
+  "prevented_transactions": [
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "transactions": 10666,
+      "basis": "Phase 8 behavioural-offset calculation using the Phase 5B high-exposure panel coefficient.",
+      "interpretation": "Most defensible narrow estimate; captures additional high-exposure loss relative to other districts, not all SDLT effects."
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "transactions": 17500,
+      "basis": "Approximate: observed Apr-Dec 2025 English Price Paid transactions grossed up by the Part 1 standard-buyer average predicted transaction drag of 3.2%.",
+      "interpretation": "Useful order-of-magnitude estimate for the national standard-threshold effect."
+    },
+    {
+      "estimate": "Net observed 2025 fall after acceleration",
+      "transactions": 72478,
+      "basis": "Matched English Price Paid count: the Apr-Dec 2025 fall vs Apr-Dec 2024, net of the Q1 2025 forestalling surge vs Q1 2024.",
+      "interpretation": "Better upper bound than the gross Apr-Dec fall, but still not credible as an SDLT-only estimate because it includes market conditions and registration effects."
+    }
+  ],
+  "observed_netting": {
+    "q1_2025_acceleration_vs_q1_2024": 94191,
+    "apr_dec_2025_fall_vs_apr_dec_2024": 166669,
+    "net_observed_2025_fall_after_acceleration": 72478,
+    "calculation": "166,669 Apr-Dec fall minus 94,191 Q1 acceleration = 72,478 net observed fall."
+  },
+  "impact_assumptions": {
+    "spending_per_prevented_move": [
+      5000,
+      10000,
+      20000
+    ],
+    "gva_share_of_spending": [
+      0.4,
+      0.6
+    ],
+    "gva_per_job_year": 75000,
+    "warning": "These are illustrative gross effects. Some spending would be displaced to other consumption, and some transactions would be delayed rather than permanently prevented."
+  },
+  "impact_rows": [
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "prevented_transactions": 10666,
+      "spending_per_prevented_move": 5000,
+      "gross_moving_related_spending_m": 53.33,
+      "gva_share": 0.4,
+      "illustrative_gva_m": 21.332,
+      "illustrative_job_years_at_75k_gva": 284.4266666666667
+    },
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "prevented_transactions": 10666,
+      "spending_per_prevented_move": 5000,
+      "gross_moving_related_spending_m": 53.33,
+      "gva_share": 0.6,
+      "illustrative_gva_m": 31.998,
+      "illustrative_job_years_at_75k_gva": 426.64
+    },
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "prevented_transactions": 10666,
+      "spending_per_prevented_move": 10000,
+      "gross_moving_related_spending_m": 106.66,
+      "gva_share": 0.4,
+      "illustrative_gva_m": 42.664,
+      "illustrative_job_years_at_75k_gva": 568.8533333333334
+    },
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "prevented_transactions": 10666,
+      "spending_per_prevented_move": 10000,
+      "gross_moving_related_spending_m": 106.66,
+      "gva_share": 0.6,
+      "illustrative_gva_m": 63.996,
+      "illustrative_job_years_at_75k_gva": 853.28
+    },
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "prevented_transactions": 10666,
+      "spending_per_prevented_move": 20000,
+      "gross_moving_related_spending_m": 213.32,
+      "gva_share": 0.4,
+      "illustrative_gva_m": 85.328,
+      "illustrative_job_years_at_75k_gva": 1137.7066666666667
+    },
+    {
+      "estimate": "Narrow panel differential, high-exposure LADs only",
+      "prevented_transactions": 10666,
+      "spending_per_prevented_move": 20000,
+      "gross_moving_related_spending_m": 213.32,
+      "gva_share": 0.6,
+      "illustrative_gva_m": 127.992,
+      "illustrative_job_years_at_75k_gva": 1706.56
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "prevented_transactions": 17500,
+      "spending_per_prevented_move": 5000,
+      "gross_moving_related_spending_m": 87.5,
+      "gva_share": 0.4,
+      "illustrative_gva_m": 35.0,
+      "illustrative_job_years_at_75k_gva": 466.6666666666667
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "prevented_transactions": 17500,
+      "spending_per_prevented_move": 5000,
+      "gross_moving_related_spending_m": 87.5,
+      "gva_share": 0.6,
+      "illustrative_gva_m": 52.5,
+      "illustrative_job_years_at_75k_gva": 700.0
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "prevented_transactions": 17500,
+      "spending_per_prevented_move": 10000,
+      "gross_moving_related_spending_m": 175.0,
+      "gva_share": 0.4,
+      "illustrative_gva_m": 70.0,
+      "illustrative_job_years_at_75k_gva": 933.3333333333334
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "prevented_transactions": 17500,
+      "spending_per_prevented_move": 10000,
+      "gross_moving_related_spending_m": 175.0,
+      "gva_share": 0.6,
+      "illustrative_gva_m": 105.0,
+      "illustrative_job_years_at_75k_gva": 1400.0
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "prevented_transactions": 17500,
+      "spending_per_prevented_move": 20000,
+      "gross_moving_related_spending_m": 350.0,
+      "gva_share": 0.4,
+      "illustrative_gva_m": 140.0,
+      "illustrative_job_years_at_75k_gva": 1866.6666666666667
+    },
+    {
+      "estimate": "Ex ante standard-buyer elasticity, England Apr-Dec 2025",
+      "prevented_transactions": 17500,
+      "spending_per_prevented_move": 20000,
+      "gross_moving_related_spending_m": 350.0,
+      "gva_share": 0.6,
+      "illustrative_gva_m": 210.0,
+      "illustrative_job_years_at_75k_gva": 2800.0
+    }
+  ],
+  "qualitative_channels": [
+    "housing-market liquidity",
+    "estate agency, conveyancing, surveying, removals, mortgage broking, and home-improvement activity",
+    "housing misallocation: families unable to upsize and older households deterred from downsizing",
+    "first-time buyer affordability in London and the South East",
+    "landlord/investor participation and rental supply",
+    "wellbeing and housing satisfaction for households with a sustained desire or need to move"
+  ]
+}

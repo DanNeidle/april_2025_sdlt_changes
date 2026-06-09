@@ -1,0 +1,355 @@
+{
+  "title": {
+    "text": "Theory projection compared with what happened",
+    "left": "50%",
+    "textAlign": "center",
+    "top": 8
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "confine": true
+  },
+  "legend": {
+    "show": true,
+    "top": 44
+  },
+  "grid": {
+    "left": "7%",
+    "right": "6%",
+    "top": 92,
+    "bottom": "14%",
+    "containLabel": true
+  },
+  "color": [
+    "#2f6f9f",
+    "#2f6f9f",
+    "#2f9e44",
+    "#8b1a1a"
+  ],
+  "_tpaTooltip": {
+    "header": "{name}",
+    "template": "{series}: {y:0,0} transactions",
+    "skipNull": true
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Jan 2024",
+      "Feb 2024",
+      "Mar 2024",
+      "Apr 2024",
+      "May 2024",
+      "Jun 2024",
+      "Jul 2024",
+      "Aug 2024",
+      "Sep 2024",
+      "Oct 2024",
+      "Nov 2024",
+      "Dec 2024",
+      "Jan 2025",
+      "Feb 2025",
+      "Mar 2025",
+      "Apr 2025",
+      "May 2025",
+      "Jun 2025",
+      "Jul 2025",
+      "Aug 2025",
+      "Sep 2025",
+      "Oct 2025",
+      "Nov 2025",
+      "Dec 2025",
+      "Jan 2026",
+      "Feb 2026",
+      "Mar 2026"
+    ]
+  },
+  "yAxis": {
+    "type": "value",
+    "axisLabel": {
+      "formatter": "{value}"
+    }
+  },
+  "series": [
+    {
+      "name": "Actual to February 2025",
+      "type": "line",
+      "connectNulls": false,
+      "data": [
+        [
+          "Jan 2024",
+          58390.0
+        ],
+        [
+          "Feb 2024",
+          63930.0
+        ],
+        [
+          "Mar 2024",
+          75420.0
+        ],
+        [
+          "Apr 2024",
+          66560.0
+        ],
+        [
+          "May 2024",
+          79780.0
+        ],
+        [
+          "Jun 2024",
+          78150.0
+        ],
+        [
+          "Jul 2024",
+          84040.0
+        ],
+        [
+          "Aug 2024",
+          90360.0
+        ],
+        [
+          "Sep 2024",
+          82240.0
+        ],
+        [
+          "Oct 2024",
+          97340.0
+        ],
+        [
+          "Nov 2024",
+          91600.0
+        ],
+        [
+          "Dec 2024",
+          86250.0
+        ],
+        [
+          "Jan 2025",
+          71880.0
+        ],
+        [
+          "Feb 2025",
+          81380.0
+        ]
+      ],
+      "encode": {
+        "x": 0,
+        "y": 1
+      },
+      "symbolSize": 6
+    },
+    {
+      "name": "Modelled, no increase",
+      "type": "line",
+      "connectNulls": false,
+      "data": [
+        [
+          "Feb 2025",
+          81380
+        ],
+        [
+          "Mar 2025",
+          75420
+        ],
+        [
+          "Apr 2025",
+          66560
+        ],
+        [
+          "May 2025",
+          79780
+        ],
+        [
+          "Jun 2025",
+          78150
+        ],
+        [
+          "Jul 2025",
+          84040
+        ],
+        [
+          "Aug 2025",
+          90360
+        ],
+        [
+          "Sep 2025",
+          82240
+        ],
+        [
+          "Oct 2025",
+          97340
+        ],
+        [
+          "Nov 2025",
+          91600
+        ],
+        [
+          "Dec 2025",
+          86250
+        ],
+        [
+          "Jan 2026",
+          58390
+        ],
+        [
+          "Feb 2026",
+          63930
+        ],
+        [
+          "Mar 2026",
+          75420
+        ]
+      ],
+      "encode": {
+        "x": 0,
+        "y": 1
+      },
+      "lineStyle": {
+        "type": "dashed"
+      },
+      "symbolSize": 6
+    },
+    {
+      "name": "Modelled, with increase",
+      "type": "line",
+      "connectNulls": false,
+      "data": [
+        [
+          "Feb 2025",
+          81380
+        ],
+        [
+          "Mar 2025",
+          133825
+        ],
+        [
+          "Apr 2025",
+          46756
+        ],
+        [
+          "May 2025",
+          64855
+        ],
+        [
+          "Jun 2025",
+          66989
+        ],
+        [
+          "Jul 2025",
+          75289
+        ],
+        [
+          "Aug 2025",
+          83225
+        ],
+        [
+          "Sep 2025",
+          76638
+        ],
+        [
+          "Oct 2025",
+          92146
+        ],
+        [
+          "Nov 2025",
+          87213
+        ],
+        [
+          "Dec 2025",
+          82471
+        ],
+        [
+          "Jan 2026",
+          56522
+        ],
+        [
+          "Feb 2026",
+          61884
+        ],
+        [
+          "Mar 2026",
+          73007
+        ]
+      ],
+      "encode": {
+        "x": 0,
+        "y": 1
+      },
+      "lineStyle": {
+        "type": "dashed"
+      },
+      "symbolSize": 6
+    },
+    {
+      "name": "Actual from March 2025",
+      "type": "line",
+      "connectNulls": false,
+      "data": [
+        [
+          "Feb 2025",
+          81380.0
+        ],
+        [
+          "Mar 2025",
+          153110.0
+        ],
+        [
+          "Apr 2025",
+          45370.0
+        ],
+        [
+          "May 2025",
+          68570.0
+        ],
+        [
+          "Jun 2025",
+          82690.0
+        ],
+        [
+          "Jul 2025",
+          87560.0
+        ],
+        [
+          "Aug 2025",
+          90130.0
+        ],
+        [
+          "Sep 2025",
+          89030.0
+        ],
+        [
+          "Oct 2025",
+          101990.0
+        ],
+        [
+          "Nov 2025",
+          90490.0
+        ],
+        [
+          "Dec 2025",
+          92600.0
+        ],
+        [
+          "Jan 2026",
+          70120.0
+        ],
+        [
+          "Feb 2026",
+          76800.0
+        ],
+        [
+          "Mar 2026",
+          89370.0
+        ]
+      ],
+      "encode": {
+        "x": 0,
+        "y": 1
+      },
+      "lineStyle": {
+        "width": 3
+      },
+      "symbolSize": 6
+    }
+  ]
+}

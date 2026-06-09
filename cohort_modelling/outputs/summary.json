@@ -1,0 +1,24 @@
+{
+  "assumptions": {
+    "ftb_share_year": 2024,
+    "price_tilt_beta": 1.8,
+    "min_ftb_probability": 0.005,
+    "max_ftb_probability": 0.9,
+    "default_hrad_share_of_non_ftb": 0.18,
+    "hrad_calibration": "Quarterly share of non-FTB transactions is calibrated to HMRC HRAD receipts where quarterly data exists; later quarters use the latest four-quarter mean.",
+    "caveat": "Price Paid is English residential completions/registrations; HMRC targets are SDLT residential return data for England and Northern Ireland and are rounded/provisional."
+  },
+  "rows": {
+    "transactions": 1596826,
+    "quarters": 8,
+    "months": 24
+  },
+  "latest_calibrated_hrad_share_of_non_ftb": 0.3161790699578092,
+  "outputs": [
+    "quarterly_revenue_fit.csv",
+    "monthly_cohorts_by_region.csv",
+    "monthly_cohorts_england.csv",
+    "summary.json",
+    "summary.md"
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "total_rows_scanned": 1775911,
+  "england_rows_matched": 1680071,
+  "unmatched_top_20": [
+    [
+      "CARDIFF",
+      10136
+    ],
+    [
+      "RHONDDA CYNON TAFF",
+      7305
+    ],
+    [
+      "SWANSEA",
+      6893
+    ],
+    [
+      "WREKIN",
+      5728
+    ],
+    [
+      "CARMARTHENSHIRE",
+      5240
+    ],
+    [
+      "NEWPORT",
+      4913
+    ],
+    [
+      "CAERPHILLY",
+      4847
+    ],
+    [
+      "FLINTSHIRE",
+      4429
+    ],
+    [
+      "BRIDGEND",
+      4316
+    ],
+    [
+      "NEATH PORT TALBOT",
+      4125
+    ],
+    [
+      "CONWY",
+      4082
+    ],
+    [
+      "THE VALE OF GLAMORGAN",
+      4064
+    ],
+    [
+      "PEMBROKESHIRE",
+      3744
+    ],
+    [
+      "POWYS",
+      3666
+    ],
+    [
+      "GWYNEDD",
+      3634
+    ],
+    [
+      "WREXHAM",
+      3421
+    ],
+    [
+      "DENBIGHSHIRE",
+      2903
+    ],
+    [
+      "MONMOUTHSHIRE",
+      2861
+    ],
+    [
+      "TORFAEN",
+      2370
+    ],
+    [
+      "CEREDIGION",
+      1979
+    ]
+  ],
+  "rows": [
+    {
+      "period": "2024 full year",
+      "area": "England",
+      "total": "876,277",
+      "share_125_250": "30.3%",
+      "share_300_500": "28.9%",
+      "share_over_125": "89.4%",
+      "share_over_250": "59.2%",
+      "share_over_300": "47.3%",
+      "share_over_425": "25.7%",
+      "share_over_500": "18.4%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "London",
+      "total": "105,942",
+      "share_125_250": "5.9%",
+      "share_300_500": "35.4%",
+      "share_over_125": "98.0%",
+      "share_over_250": "92.1%",
+      "share_over_300": "86.6%",
+      "share_over_425": "64.9%",
+      "share_over_500": "51.2%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "South East",
+      "total": "147,118",
+      "share_125_250": "17.0%",
+      "share_300_500": "40.1%",
+      "share_over_125": "96.4%",
+      "share_over_250": "79.5%",
+      "share_over_300": "67.6%",
+      "share_over_425": "38.4%",
+      "share_over_500": "27.5%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "London and South East",
+      "total": "253,060",
+      "share_125_250": "12.4%",
+      "share_300_500": "38.1%",
+      "share_over_125": "97.1%",
+      "share_over_250": "84.7%",
+      "share_over_300": "75.5%",
+      "share_over_425": "49.5%",
+      "share_over_500": "37.4%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "North East",
+      "total": "48,019",
+      "share_125_250": "40.0%",
+      "share_300_500": "11.4%",
+      "share_over_125": "62.5%",
+      "share_over_250": "22.5%",
+      "share_over_300": "14.9%",
+      "share_over_425": "5.6%",
+      "share_over_500": "3.5%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "North West",
+      "total": "122,554",
+      "share_125_250": "43.1%",
+      "share_300_500": "18.7%",
+      "share_over_125": "79.9%",
+      "share_over_250": "36.8%",
+      "share_over_300": "25.5%",
+      "share_over_425": "10.6%",
+      "share_over_500": "6.8%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "Yorkshire and The Humber",
+      "total": "90,738",
+      "share_125_250": "45.9%",
+      "share_300_500": "17.2%",
+      "share_over_125": "80.4%",
+      "share_over_250": "34.5%",
+      "share_over_300": "23.5%",
+      "share_over_425": "9.7%",
+      "share_over_500": "6.3%"
+    },
+    {
+      "period": "2024 full year",
+      "area": "North of England",
+      "total": "261,311",
+      "share_125_250": "43.5%",
+      "share_300_500": "16.8%",
+      "share_over_125": "76.9%",
+      "share_over_250": "33.4%",
+      "share_over_300": "22.9%",
+      "share_over_425": "9.4%",
+      "share_over_500": "6.0%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "England",
+      "total": "275,701",
+      "share_125_250": "28.3%",
+      "share_300_500": "32.1%",
+      "share_over_125": "91.7%",
+      "share_over_250": "63.4%",
+      "share_over_300": "51.6%",
+      "share_over_425": "27.9%",
+      "share_over_500": "19.5%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "London",
+      "total": "36,163",
+      "share_125_250": "5.1%",
+      "share_300_500": "38.5%",
+      "share_over_125": "98.8%",
+      "share_over_250": "93.7%",
+      "share_over_300": "88.8%",
+      "share_over_425": "65.9%",
+      "share_over_500": "50.3%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "South East",
+      "total": "48,083",
+      "share_125_250": "15.6%",
+      "share_300_500": "42.8%",
+      "share_over_125": "97.3%",
+      "share_over_250": "81.8%",
+      "share_over_300": "71.0%",
+      "share_over_425": "40.1%",
+      "share_over_500": "28.2%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "London and South East",
+      "total": "84,246",
+      "share_125_250": "11.1%",
+      "share_300_500": "40.9%",
+      "share_over_125": "97.9%",
+      "share_over_250": "86.9%",
+      "share_over_300": "78.7%",
+      "share_over_425": "51.2%",
+      "share_over_500": "37.7%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "North East",
+      "total": "13,359",
+      "share_125_250": "40.3%",
+      "share_300_500": "13.9%",
+      "share_over_125": "66.7%",
+      "share_over_250": "26.4%",
+      "share_over_300": "18.0%",
+      "share_over_425": "6.5%",
+      "share_over_500": "4.1%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "North West",
+      "total": "37,156",
+      "share_125_250": "42.5%",
+      "share_300_500": "21.6%",
+      "share_over_125": "84.0%",
+      "share_over_250": "41.5%",
+      "share_over_300": "29.2%",
+      "share_over_425": "12.0%",
+      "share_over_500": "7.7%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "Yorkshire and The Humber",
+      "total": "26,179",
+      "share_125_250": "45.0%",
+      "share_300_500": "19.7%",
+      "share_over_125": "83.2%",
+      "share_over_250": "38.3%",
+      "share_over_300": "26.2%",
+      "share_over_425": "10.6%",
+      "share_over_500": "6.5%"
+    },
+    {
+      "period": "2025 Jan-Mar pre-change",
+      "area": "North of England",
+      "total": "76,694",
+      "share_125_250": "43.0%",
+      "share_300_500": "19.6%",
+      "share_over_125": "80.7%",
+      "share_over_250": "37.7%",
+      "share_over_300": "26.2%",
+      "share_over_425": "10.6%",
+      "share_over_500": "6.7%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "England",
+      "total": "528,093",
+      "share_125_250": "31.5%",
+      "share_300_500": "28.6%",
+      "share_over_125": "89.8%",
+      "share_over_250": "58.3%",
+      "share_over_300": "46.1%",
+      "share_over_425": "24.8%",
+      "share_over_500": "17.5%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "London",
+      "total": "57,318",
+      "share_125_250": "6.5%",
+      "share_300_500": "35.3%",
+      "share_over_125": "98.6%",
+      "share_over_250": "92.1%",
+      "share_over_300": "86.1%",
+      "share_over_425": "64.8%",
+      "share_over_500": "50.8%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "South East",
+      "total": "88,517",
+      "share_125_250": "17.4%",
+      "share_300_500": "40.2%",
+      "share_over_125": "96.8%",
+      "share_over_250": "79.4%",
+      "share_over_300": "67.6%",
+      "share_over_425": "38.5%",
+      "share_over_500": "27.4%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "London and South East",
+      "total": "145,835",
+      "share_125_250": "13.1%",
+      "share_300_500": "38.3%",
+      "share_over_125": "97.5%",
+      "share_over_250": "84.4%",
+      "share_over_300": "74.9%",
+      "share_over_425": "48.9%",
+      "share_over_500": "36.6%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "North East",
+      "total": "29,663",
+      "share_125_250": "41.6%",
+      "share_300_500": "10.9%",
+      "share_over_125": "63.1%",
+      "share_over_250": "21.4%",
+      "share_over_300": "14.1%",
+      "share_over_425": "5.3%",
+      "share_over_500": "3.2%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "North West",
+      "total": "75,858",
+      "share_125_250": "44.7%",
+      "share_300_500": "18.5%",
+      "share_over_125": "81.5%",
+      "share_over_250": "36.8%",
+      "share_over_300": "25.2%",
+      "share_over_425": "10.5%",
+      "share_over_500": "6.7%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "Yorkshire and The Humber",
+      "total": "55,436",
+      "share_125_250": "46.9%",
+      "share_300_500": "17.1%",
+      "share_over_125": "81.2%",
+      "share_over_250": "34.3%",
+      "share_over_300": "23.0%",
+      "share_over_425": "9.4%",
+      "share_over_500": "5.9%"
+    },
+    {
+      "period": "2025 Apr-Dec post-change",
+      "area": "North of England",
+      "total": "160,957",
+      "share_125_250": "44.9%",
+      "share_300_500": "16.6%",
+      "share_over_125": "78.0%",
+      "share_over_250": "33.1%",
+      "share_over_300": "22.4%",
+      "share_over_425": "9.2%",
+      "share_over_500": "5.8%"
+    }
+  ]
+}

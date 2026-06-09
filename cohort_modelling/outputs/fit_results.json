@@ -1,0 +1,21 @@
+{
+  "fit_quarters": [
+    "2024 Q1",
+    "2024 Q2",
+    "2024 Q3",
+    "2024 Q4",
+    "2025 Q1"
+  ],
+  "objective": "Minimise equal-weight combined RMSE of percentage deviation from HMRC residential receipts and HMRC FTBR claims over the five fit quarters.",
+  "method": "SciPy differential_evolution over bounded parameters, polished with bounded Powell minimisation.",
+  "best": {
+    "price_tilt_beta": 0.6572359099369762,
+    "ftb_share_multiplier": 0.8255424701767459,
+    "other_property_weight": 3.3004981518970847e-09,
+    "objective_score": 5.089020898030603,
+    "receipt_rmse_pct": 5.977662631493742,
+    "receipt_mae_pct": 5.386442081456957,
+    "ftbr_claims_rmse_pct": 4.007969169695262,
+    "ftbr_claims_mae_pct": 3.5255271093379683
+  }
+}
